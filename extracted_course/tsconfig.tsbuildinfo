@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/callout.tsx","./src/components/codeblock.tsx","./src/components/lessoncard.tsx","./src/components/mainlayout.tsx","./src/components/moduleheader.tsx","./src/components/pagenav.tsx","./src/data/navigation.ts","./src/pages/home.tsx","./src/pages/lessonpage.tsx"],"version":"5.9.3"}
